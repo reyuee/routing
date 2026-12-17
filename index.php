@@ -1,6 +1,8 @@
 
 <?php
 
+require 'nav.php';
+
 $routes = [
     'home'     => 'pages/home.php',
     'about'    => 'pages/about.php',
@@ -8,7 +10,6 @@ $routes = [
     'contact'  => 'pages/contact.php'
 ];
 
-echo "Hello world!";
 
 $page = $_GET['page'] ?? 'home';
 

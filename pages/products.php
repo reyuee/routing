@@ -6,6 +6,10 @@
     <title>404</title>
 </head>
 <body>
+    <? require 'nav.php'?>
     <h1> Products </h1>
+
+
 </body>
 </html>
+
